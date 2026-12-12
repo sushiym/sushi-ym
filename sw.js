@@ -1,5 +1,5 @@
 // SUSHI YM takip — offline cache
-const VER = "sushi-ym-v1";
+const VER = "sushi-ym-v2";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png",
   "https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js",
   "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js",
