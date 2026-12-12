@@ -464,6 +464,21 @@ details.fold[open]>summary{margin-bottom:8px}
 </style>
 </head>
 <body>
+<!-- 12.12.2026, owner «да»: this address (sushiym.github.io) is no longer updated; the program lives at takip.sushiym.com (repo sushiym/sushiym-app) -->
+<div id="ymMoved" translate="no" style="position:relative;z-index:9999;background:#8E1B24;color:#fff;padding:10px 14px;font:600 15px/1.35 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;text-align:center">
+  <span id="ymMovedT"></span>
+  <a id="ymMovedA" href="https://takip.sushiym.com/" style="background:#fff;color:#8E1B24;border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap"></a>
+</div>
+<script>(function(){
+  var T = {
+    ru:["Программа переехала: этот адрес больше не обновляется, здесь нет новых функций (скидка Hot December, автообновление). Попросите управление подключить это устройство на новом адресе.", "Открыть takip.sushiym.com"],
+    tr:["Program taşındı: bu adres artık güncellenmiyor, yeni özellikler burada yok (Hot December indirimi, otomatik güncelleme). Yönetimden bu cihazı yeni adreste bağlamasını isteyin.", "takip.sushiym.com'u aç"],
+    en:["The program has moved: this address is no longer updated and lacks new features (Hot December discount, auto-update). Ask the management to connect this device at the new address.", "Open takip.sushiym.com"]
+  };
+  var l = "ru"; try { var x = localStorage.getItem("sushi.lang"); if (T[x]) l = x; } catch(e){}
+  document.getElementById("ymMovedT").textContent = T[l][0];
+  document.getElementById("ymMovedA").textContent = T[l][1];
+})();</script>
 <header class="top"><div class="wrap">
   <div class="hrow"><h1 translate="no">SUSHI YM takip</h1>
     <div class="langs" id="langs">
